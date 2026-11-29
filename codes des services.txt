@@ -1,0 +1,26 @@
+        --CONNEXION---
+--les employés:
+
+---CONNEXION FOURNISSEUR---
+
+*email:ayachahrani@gmail.com
+*nom:aya chahrani
+*code service:A002
+
+---CONNEXION ADMIN---
+
+*email:zinebeladli79@gmail.com
+*nom:zineb eladly
+*code service: A00B
+
+---CONNEXION GESTION COMMANDE---
+
+*email:fatimachahrani123@gmail.com
+*nom:fatima chahrani
+*code service:A016
+
+---CONNEXION RH (ressource humaines) -----
+
+*email:alifaiz@gmail.com
+*nom:ali faiz
+*code service: AA0C
